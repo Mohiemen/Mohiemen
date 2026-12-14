@@ -1,6 +1,6 @@
 ### Hi, I'm Mohiemen
 
-**CEO of [Intelactory](https://intelactory.com)**, the AI native factory operating system for textile and apparel manufacturers. Industrial & Production Engineer, building Industry 5.0 factories from Dhaka, Bangladesh. Also founder of WispFile.
+**CTO of [Intelactory](https://intelactory.com)**, the AI native factory operating system for textile and apparel manufacturers. Industrial & Production Engineer, building Industry 5.0 factories from Dhaka, Bangladesh. Also founder of WispFile.
 
 **What we're building at Intelactory**
 
